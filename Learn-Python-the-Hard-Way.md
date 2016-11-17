@@ -1,0 +1,3 @@
+This is where I "LPtHW" Short sweet and mostly free, but filled with knowledge that gets you thinking in code.
+
+more to come...
